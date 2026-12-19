@@ -1,0 +1,1 @@
+export const MONGODB_CLOUD_URI = "mongodb+srv://Admin:54321@cluster0.gugemfd.mongodb.net/METAPORTAL"
